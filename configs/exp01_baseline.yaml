@@ -17,7 +17,7 @@ train:
 
 model:
   type: tiny_mlp
-  hidden_dim: 64
+  hidden_dim: 128
   n_classes: 2
 
 tracking:
@@ -29,6 +29,8 @@ tracking:
     variant: baseline
     changed_param: none
     hypothesis: "baseline para comparação"
+
+mlflow_tracking_uri: file:./mlruns
 
 runtime:
   deterministic: true

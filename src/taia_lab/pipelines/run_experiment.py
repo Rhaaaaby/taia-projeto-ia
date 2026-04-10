@@ -255,7 +255,7 @@ def run(cfg: ExperimentConfig, config_path: Path) -> None:
     device = torch.device(device_str)
 
     # MLflow local
-    mlflow.set_tracking_uri(str(mlruns_dir))
+    mlflow.set_tracking_uri("file:./mlruns")
     mlflow.set_experiment(cfg.mlflow_experiment_name)
 
     X_train, y_train, X_val, y_val = make_data(cfg)

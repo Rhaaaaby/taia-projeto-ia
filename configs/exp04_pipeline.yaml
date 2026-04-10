@@ -34,4 +34,4 @@ tracking:
 
 runtime:
   deterministic: true
-  device_preference: auto   # auto|cuda|mps|cpu
+  device_preference: cuda  # auto|cuda|mps|cpu
