@@ -1,0 +1,31 @@
+TAIA — Aula 03 — Runner de experimentos (YAML + MLflow)
+device=cpu
+device_str=cpu
+deterministic_requested=True
+deterministic_effective=True
+config_file=configs\exp01_baseline.yaml
+
+name=exp01_baseline
+description=Experimento base para comparação. Objetivo: estabelecer uma referência de desempenho com parâmetros conservadores e reprodutíveis.
+seed=42
+n_samples=1200
+n_features=20
+test_size=0.2
+epochs=5
+batch_size=64
+lr=0.001
+hidden_dim=64 #valor original
+n_classes=2
+mlflow_experiment_name=taia_aula03
+tags={'aula': '03', 'run_type': 'experiment', 'variant': 'baseline', 'changed_param': 'none', 'hypothesis': 'baseline para comparação'}
+deterministic=True
+device_preference=auto
+
+EPOCH,TRAIN_LOSS,VAL_LOSS,VAL_ACC
+1,0.633954,0.553730,0.775000
+2,0.529575,0.476262,0.837500
+3,0.466394,0.422610,0.858333
+4,0.423683,0.386262,0.850000
+5,0.392885,0.359114,0.858333
+
+model_path=C:\Users\rhaab\OneDrive\Faculdade\quinto semestre\taia\taia-lab\models\exp01_baseline_20260410-014135.pt
